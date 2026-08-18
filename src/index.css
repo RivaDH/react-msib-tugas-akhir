@@ -1,0 +1,30 @@
+:root {
+  --cork: #4a3527;
+  --paper: #f7f3e8;
+  --ink: #2b2320;
+  --yellow: #fff2a8;
+  --mint: #c8e6c9;
+  --pink: #ffd1dc;
+  --lavender: #d4c5f9;
+  --peach: #ffd9b3;
+  --font-display: 'Caveat', cursive;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: var(--cork);
+  background-image: radial-gradient(circle at 1px 1px, rgba(0, 0, 0, 0.15) 1px, transparent 0);
+  background-size: 20px 20px;
+  color: var(--ink);
+}
+
+button {
+  font-family: inherit;
+}

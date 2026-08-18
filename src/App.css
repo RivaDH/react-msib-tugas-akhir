@@ -1,0 +1,212 @@
+.app__content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+.note-form {
+  background: var(--paper);
+  border-radius: 4px;
+  padding: 1.25rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.note-form__title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  border: none;
+  border-bottom: 2px dashed rgba(43, 35, 32, 0.3);
+  padding: 0.4rem 0;
+  background: transparent;
+  outline: none;
+}
+
+.note-form__counter {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: rgba(43, 35, 32, 0.5);
+  text-align: right;
+}
+
+.note-form__body {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  border: 1px solid rgba(43, 35, 32, 0.15);
+  border-radius: 4px;
+  padding: 0.6rem;
+  resize: vertical;
+  outline: none;
+}
+
+.note-form__submit {
+  align-self: flex-start;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  background: var(--ink);
+  color: var(--paper);
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.note-form__submit:hover {
+  transform: translateY(-2px);
+}
+
+.search-bar {
+  margin-bottom: 2rem;
+}
+
+.search-bar__input {
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  padding: 0.7rem 1rem;
+  border-radius: 4px;
+  border: none;
+  background: rgba(247, 243, 232, 0.9);
+  outline: none;
+}
+
+.note-section {
+  margin-bottom: 2.5rem;
+}
+
+.note-section__title {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(247, 243, 232, 0.6);
+  border-bottom: 1px solid rgba(247, 243, 232, 0.15);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.note-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.note-list__empty {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: rgba(247, 243, 232, 0.5);
+}
+
+.note-card {
+  position: relative;
+  padding: 1.25rem 1rem 1rem;
+  border-radius: 2px;
+  box-shadow: 3px 6px 12px rgba(0, 0, 0, 0.3);
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.note-card:hover {
+  transform: translateY(-4px) rotate(0deg) !important;
+  box-shadow: 5px 10px 18px rgba(0, 0, 0, 0.35);
+}
+
+.note-card--rotate-0 { transform: rotate(-2deg); }
+.note-card--rotate-1 { transform: rotate(1.5deg); }
+.note-card--rotate-2 { transform: rotate(-1deg); }
+.note-card--rotate-3 { transform: rotate(2.5deg); }
+.note-card--rotate-4 { transform: rotate(-2.5deg); }
+
+.note-card--yellow { background: var(--yellow); }
+.note-card--mint { background: var(--mint); }
+.note-card--pink { background: var(--pink); }
+.note-card--lavender { background: var(--lavender); }
+.note-card--peach { background: var(--peach); }
+
+.note-card__pin {
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #b33;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.note-card__title {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  margin: 0 0 0.4rem;
+}
+
+.note-card__body {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  flex: 1;
+  margin: 0 0 0.75rem;
+  word-break: break-word;
+}
+
+.note-card__date {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  opacity: 0.6;
+  margin-bottom: 0.6rem;
+}
+
+.note-card__actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.note-card__action {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  background: rgba(0, 0, 0, 0.08);
+  border: none;
+  padding: 0.35rem 0.6rem;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.note-card__action--danger:hover {
+  background: rgba(179, 51, 51, 0.25);
+}
+
+.header {
+  text-align: center;
+  padding: 3rem 1rem 1.5rem;
+}
+
+.header__title {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  color: var(--paper);
+  margin: 0;
+  line-height: 1;
+}
+
+.header__subtitle {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: rgba(247, 243, 232, 0.7);
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 480px) {
+  .header__title {
+    font-size: 2.5rem;
+  }
+
+  .note-list {
+    grid-template-columns: 1fr;
+  }
+}
